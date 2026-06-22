@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>História da Copa do Mundo FIFA • Site Oficial da Memória</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Playfair+Display:wght@700&amp;display=swap');
+        
+        body { font-family: 'Inter', system_ui, sans-serif; }
+        .heading-font { font-family: 'Playfair Display', Georgia, serif; font-weight: 700; line-height: 1.1; }
+        
+        .legend-card {
+            transition: all 0.3s ease;
+        }
+        .legend-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+        
+        .fifa-table {
+            border-collapse: separate;
+            border-spacing: 0;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-200">
+
+    <!-- NAVBAR -->
+    <nav class="bg-slate-900/95 backdrop-blur-lg border-b border-slate-800 sticky top-0 z-50">
+        <div class="max-w-screen-2xl mx-auto px-8 py-5 flex items-center justify-between">
+            <div class="flex items-center gap-x-3">
+                <div class="w-11 h-11 bg-emerald-600 rounded-2xl flex items-center justify-center">
+                    <i class="fas fa-trophy text-white text-3xl"></i>
+                </div>
+                <div>
+                    <span class="font-bold text-3xl tracking-tighter">Copa do Mundo</span>
+                    <span class="text-emerald-400 text-sm font-medium block -mt-1">História Oficial</span>
+                </div>
+            </div>
+            
+            <div class="hidden md:flex items-center gap-x-8 text-sm font-medium">
+                <a href="#origem" class="nav-link text-slate-300 hover:text-white">Origem</a>
+                <a href="#campeoes" class="nav-link text-slate-300 hover:text-white">Campeões</a>
+                <a href="#lendas" class="nav-link text-slate-300 hover:text-white">Lendas</a>
+                <a href="#brasil" class="nav-link text-slate-300 hover:text-white">Brasil</a>
+                <a href="#2026" class="nav-link text-slate-300 hover:text-white">Copa 2026</a>
+            </div>
+            
+            <button onclick="document.getElementById('2026').scrollIntoView({ behavior: 'smooth' })" 
+                    class="hidden md:block px-6 py-2.5 text-sm font-semibold bg-emerald-600 hover:bg-emerald-500 transition-colors rounded-3xl">
+                Ver Copa 2026
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="relative h-[100dvh] min-h-[680px] flex items-center justify-center overflow-hidden" 
+            style="background-image: linear-gradient(rgba(15,23,42,0.88), rgba(15,23,42,0.92)), url('https://picsum.photos/id/1015/2000/1200'); background-size: cover; background-position: center;">
+        <div class="relative z-10 max-w-screen-2xl mx-auto px-6 text-center">
+            <div class="inline-flex items-center gap-x-2 bg-white/10 backdrop-blur-md px-5 py-1.5 rounded-3xl mb-6 border border-white/20">
+                <div class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></div>
+                <span class="text-sm font-medium tracking-[1px]">22 EDIÇÕES • 8 CAMPEÕES • 96 ANOS DE HISTÓRIA</span>
+            </div>
+            
+            <h1 class="heading-font text-7xl md:text-8xl font-bold tracking-tighter leading-none mb-4">
+                A História da<br>
+                <span class="bg-gradient-to-r from-amber-400 to-yellow-500 bg-clip-text text-transparent">Copa do Mundo</span>
+            </h1>
+            
+            <p class="max-w-xl mx-auto text-xl md:text-2xl text-slate-300 mb-10">
+                Das origens em 1930 até a maior edição de todos os tempos em 2026
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button onclick="document.getElementById('lendas').scrollIntoView({ behavior: 'smooth' })" 
+                        class="px-9 py-4 bg-white text-slate-950 font-semibold rounded-3xl flex items-center justify-center gap-x-3 hover:bg-amber-100 transition-all text-lg shadow-xl">
+                    Ver as Lendas
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ORIGEM -->
+    <section id="origem" class="max-w-screen-2xl mx-auto px-6 pt-20 pb-16">
+        <div class="max-w-4xl mx-auto text-center mb-12">
+            <span class="text-emerald-400 font-semibold tracking-widest text-sm">CAPÍTULO 1</span>
+            <h2 class="heading-font text-6xl tracking-tighter mt-3">Como foi criada a Copa do Mundo?</h2>
+        </div>
+        
+        <div class="max-w-4xl mx-auto bg-slate-900 rounded-3xl p-10 md:p-14 border border-slate-800">
+            <div class="prose prose-invert max-w-none text-[15.5px] leading-relaxed">
+                <p class="text-xl text-slate-300">A história da Copa do Mundo começou há quase um século. O evento é uma criação do francês <strong class="text-emerald-300">Jules Rimet</strong>, ex-presidente da FIFA, que em 1928 instituiu a primeira edição para ser realizada dois anos depois, em 1930.</p>
+                
+                <p>Ao vencedor, seria entregue a taça que levava o nome do então mandatário, e a posse do troféu em definitivo iria para a primeira seleção que fosse tricampeã.</p>
+                
+                <div class="my-8 p-6 bg-slate-950 rounded-2xl border-l-4 border-emerald-500">
+                    <p class="font-medium">A primeira Copa do Mundo foi sediada no <strong>Uruguai</strong>, em homenagem ao país que havia conquistado o bicampeonato olímpico no futebol, em 1924 e 1928, e que comemorava o centenário da sua independência.</p>
+                </div>
+                
+                <p>De forma diferente de outras edições, em 1930 as seleções participantes foram indicadas por convite. Apenas quatro times europeus disputaram o torneio, pois outros desistiram devido à dificuldade de viajar para a América do Sul na época.</p>
+                
+                <p class="mt-6">A seleção da casa levantou a taça após vencer a Argentina por <strong>4 a 2</strong> na final, no Estádio Centenário, em Montevidéu.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- POR QUE É TÃO GRANDIOSA -->
+    <section class="bg-slate-900 py-16 border-y border-slate-800">
+        <div class="max-w-screen-2xl mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center mb-12">
+                <span class="text-emerald-400 font-semibold tracking-widest text-sm">CAPÍTULO 2</span>
+                <h2 class="heading-font text-5xl md:text-6xl tracking-tighter mt-3">Por que este evento se tornou tão grandioso?</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-6 max-w-screen-2xl mx-auto">
+                <div class="bg-slate-950 p-8 rounded-3xl border border-slate-800">
+                    <div class="text-emerald-400 mb-4"><i class="fas fa-globe text-4xl"></i></div>
+                    <div class="text-5xl font-bold mb-1">5 bilhões</div>
+                    <div class="text-lg font-semibold">de pessoas engajadas na Copa de 2022</div>
+                </div>
+                
+                <div class="bg-slate-950 p-8 rounded-3xl border border-slate-800">
+                    <div class="text-amber-400 mb-4"><i class="fas fa-chart-line text-4xl"></i></div>
+                    <div class="text-5xl font-bold mb-1">US$ 7,6 bi</div>
+                    <div class="text-lg font-semibold">de receita no ciclo 2019-2022</div>
+                </div>
+                
+                <div class="bg-slate-950 p-8 rounded-3xl border border-slate-800">
+                    <div class="text-emerald-400 mb-4"><i class="fas fa-handshake text-4xl"></i></div>
+                    <div class="text-5xl font-bold mb-1">US$ 80,1 bi</div>
+                    <div class="text-lg font-semibold">de produção econômica global esperada em 2026</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CAMPEÕES -->
+    <section id="campeoes" class="max-w-screen-2xl mx-auto px-6 pt-20 pb-16">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-y-4 mb-10">
+            <div>
+                <span class="text-emerald-400 font-semibold tracking-widest text-sm">CAPÍTULO 3</span>
+                <h2 class="heading-font text-6xl tracking-tighter">Todos os Campeões da História</h2>
+            </div>
+            <p class="text-slate-400 max-w-md">Oito seleções já ergueram a taça desde 1930. O Brasil é o maior vencedor com 5 títulos.</p>
+        </div>
+        
+        <div class="bg-slate-900 rounded-3xl border border-slate-800 overflow-hidden shadow-2xl">
+            <table class="w-full fifa-table text-sm">
+                <thead>
+                    <tr class="bg-slate-950">
+                        <th class="px-8 py-5 text-left font-semibold">Ano</th>
+                        <th class="px-6 py-5 text-left font-semibold">Sede</th>
+                        <th class="px-6 py-5 text-left font-semibold">Campeão</th>
+                        <th class="px-6 py-5 text-center font-semibold">Placar Final</th>
+                        <th class="px-6 py-5 text-left font-semibold">Vice-campeão</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-800 text-[15px]">
+                    <tr><td class="px-8 py-4 font-medium">1930</td><td class="px-6 py-4">Uruguai</td><td class="px-6 py-4 font-semibold text-emerald-300">Uruguai</td><td class="px-6 py-4 text-center font-mono">4–2</td><td class="px-6 py-4">Argentina</td></tr>
+                    <tr><td class="px-8 py-4 font-medium">1934</td><td class="px-6 py-4">Itália</td><td class="px-6 py-4 font-semibold text-emerald-300">Itália</td><td class="px-6 py-4 text-center font-mono">2–1 (pr)</td><td class="px-6 py-4">Tchecoslováquia</td></tr>
+                    <tr><td class="px-8 py-4 font-medium">1938</td><td class="px-6 py-4">França</td><td class="px-6 py-4 font-semibold text-emerald-300">Itália</td><td class="px-6 py-4 text-center font-mono">4–2</td><td class="px-6 py-4">Hungria</td></tr>
+                    <tr><td class="px-8 py-4 font-medium">1950</td><td class="px-6 py-4">Brasil</td><td class="px-6 py-4 font-semibold text-emerald-300">Uruguai</td><td class="px-6 py-4 text-center font-mono">2–1</td><td class="px-6 py-4">Brasil</td></tr>
+                    <tr><td class="px-8 py-4 font-medium">1954</td><td class="px-6 py-4">Suíça</td><td class="px-6 py-4 font-semibold text-emerald-300">Alemanha Oc.</td><td class="px-6 py-4 text-center font-mono">3–2</td><td class="px-6 py-4">Hungria</td></tr>
+                    <tr><td class="px-8 py-4 font-medium">1958</td><td class="px-6 py-4">Suécia</td><td class="px-6 py-4 font-semibold text-emerald-300">Brasil</td><td class="px-6 py-4 text-center font-mono">5–2</td><td class="px-6 py-4">Suécia</td></tr>
+                    <tr><td class="px-8 py-4 font-medium">1962</td><td class="px-6 py-4">Chile</td><td class="px-6 py-4 font-semibold text-emerald-300">Brasil</td><td class="px-6 py-4 text-center font-mono">3–1</td><td class="px-6 py-4">Tchecoslováquia</td></tr>
+                    <tr><td class="px-8 py-4 font-medium">1966</td><td class="px-6 py-4">Inglaterra</td><td class="px-6 py-4 font-semibold text-emerald-300">Inglaterra</td><td class="px-6 py-4 text-center font-mono">4–2</td><td class="px-6 py-4">Alemanha Oc.</td></tr>
+                    <tr><td class="px-8 py-4 font-medium">1970</td><td class="px-6 py-4">México</td><td class="px-6 py-4 font-semibold text-emerald-300">Brasil</td><td class="px-6 py-4 text-center font-mono">4–1</td><td class="px-6 py-4">Itália</td></tr>
+                    <tr><td class="px-8 py-4 font-medium">1974</td><td class="px-6 py-4">Alemanha Oc.</td><td class="px-6 py-4 font-semibold text-emerald-300">Alemanha Oc.</td><td class="px-6 py-4 text-center font-mono">2–1</td><td class="px-6 py-4">Holanda</td></tr>
+                    <tr><td class="px-8 py-4 font-medium">1978</td><td class="px-6 py-4">Argentina</td><td class="px-6 py-4 font-semibold text-emerald-300">Argentina</td><td class="px-6 py-4 text-center font-mono">3–1</td><td class="px-6 py-4">Holanda</td></tr>
+                    <tr><td class="px-8 py-4 font-medium">1982</td><td class="px-6 py-4">Espanha</td><td class="px-6 py-4 font-semibold text-emerald-300">Itália</td><td class="px-6 py-4 text-center font-mono">3–1</td><td class="px-6 py-4">Alemanha Oc.</td></tr>
+                    <tr><td class="px-8 py-4 font-medium">1986</td><td class="px-6 py-4">México</td><td class="px-6 py-4 font-semibold text-emerald-300">Argentina</td><td class="px-6 py-4 text-center font-mono">3–2</td><td class="px-6 py-4">Alemanha Oc.</td></tr>
+                    <tr><td class="px-8 py-4 font-medium">1990</td><td class="px-6 py-4">Itália</td><td class="px-6 py-4 font-semibold text-emerald-300">Alemanha Oc.</td><td class="px-6 py-4 text-center font-mono">1–0</td><td class="px-6 py-4">Argentina</td></tr>
+                    <tr><td class="px-8 py-4 font-medium">1994</td><td class="px-6 py-4">Estados Unidos</td><td class="px-6 py-4 font-semibold text-emerald-300">Brasil</td><td class="px-6 py-4 text-center font-mono">0–0 (3–2 pên.)</td><td class="px-6 py-4">Itália</td></tr>
+                    <tr><td class="px-8 py-4 font-medium">1998</td><td class="px-6 py-4">França</td><td class="px-6 py-4 font-semibold text-emerald-300">França</td><td class="px-6 py-4 text-center font-mono">3–0</td><td class="px-6 py-4">Brasil</td></tr>
+                    <tr><td class="px-8 py-4 font-medium">2002</td><td class="px-6 py-4">Coreia/Japão</td><td class="px-6 py-4 font-semibold text-emerald-300">Brasil</td><td class="px-6 py-4 text-center font-mono">2–0</td><td class="px-6 py-4">Alemanha</td></tr>
+                    <tr><td class="px-8 py-4 font-medium">2006</td><td class="px-6 py-4">Alemanha</td><td class="px-6 py-4 font-semibold text-emerald-300">Itália</td><td class="px-6 py-4 text-center font-mono">1–1 (5–3 pên.)</td><td class="px-6 py-4">França</td></tr>
+                    <tr><td class="px-8 py-4 font-medium">2010</td><td class="px-6 py-4">África do Sul</td><td class="px-6 py-4 font-semibold text-emerald-300">Espanha</td><td class="px-6 py-4 text-center font-mono">1–0 (pr)</td><td class="px-6 py-4">Holanda</td></tr>
+                    <tr><td class="px-8 py-4 font-medium">2014</td><td class="px-6 py-4">Brasil</td><td class="px-6 py-4 font-semibold text-emerald-300">Alemanha</td><td class="px-6 py-4 text-center font-mono">1–0 (pr)</td><td class="px-6 py-4">Argentina</td></tr>
+                    <tr><td class="px-8 py-4 font-medium">2018</td><td class="px-6 py-4">Rússia</td><td class="px-6 py-4 font-semibold text-emerald-300">França</td><td class="px-6 py-4 text-center font-mono">4–2</td><td class="px-6 py-4">Croácia</td></tr>
+                    <tr class="bg-emerald-950/40"><td class="px-8 py-4 font-medium">2022</td><td class="px-6 py-4">Catar</td><td class="px-6 py-4 font-semibold text-emerald-300">Argentina</td><td class="px-6 py-4 text-center font-mono">3–3 (4–2 pên.)</td><td class="px-6 py-4">França</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- LENDAS (SEM FOTOS - VERSÃO LIMPA) -->
+    <section id="lendas" class="max-w-screen-2xl mx-auto px-6 pt-16 pb-20 bg-slate-900">
+        <div class="max-w-3xl mx-auto text-center mb-12">
+            <span class="text-emerald-400 font-semibold tracking-widest text-sm">CAPÍTULO 4</span>
+            <h2 class="heading-font text-6xl tracking-tighter mt-2">Lendas que Fizeram História</h2>
+            <p class="mt-3 text-slate-400">Os maiores jogadores da história da Copa do Mundo</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
+            
+            <!-- PELÉ -->
+            <div onclick="showLegendModal('pele')" class="legend-card bg-slate-950 border border-slate-700 hover:border-emerald-600 rounded-3xl p-7 cursor-pointer transition-all">
+                <div class="flex items-center gap-x-4">
+                    <div class="w-14 h-14 bg-emerald-600 rounded-2xl flex items-center justify-center flex-shrink-0">
+                        <i class="fas fa-user text-white text-3xl"></i>
+                    </div>
+                    <div>
+                        <div class="text-emerald-400 text-xs font-bold tracking-widest">BRASIL</div>
+                        <div class="text-3xl font-bold tracking-tight">Pelé</div>
+                    </div>
+                </div>
+                <div class="mt-5">
+                    <span class="inline-block bg-emerald-900 text-emerald-300 text-xs px-3 py-1 rounded-2xl font-semibold">3 TÍTULOS</span>
+                    <p class="text-sm text-slate-300 mt-4">O Rei. Único tricampeão da história (1958, 1962 e 1970).</p>
+                </div>
+            </div>
+            
+            <!-- MARADONA -->
+            <div onclick="showLegendModal('maradona')" class="legend-card bg-slate-950 border border-slate-700 hover:border-amber-500 rounded-3xl p-7 cursor-pointer transition-all">
+                <div class="flex items-center gap-x-4">
+                    <div class="w-14 h-14 bg-amber-500 rounded-2xl flex items-center justify-center flex-shrink-0">
+                        <i class="fas fa-user text-white text-3xl"></i>
+                    </div>
+                    <div>
+                        <div class="text-amber-400 text-xs font-bold tracking-widest">ARGENTINA</div>
+                        <div class="text-3xl font-bold tracking-tight">Maradona</div>
+                    </div>
+                </div>
+                <div class="mt-5">
+                    <span class="inline-block bg-amber-900 text-amber-300 text-xs px-3 py-1 rounded-2xl font-semibold">1986</span>
+                    <p class="text-sm text-slate-300 mt-4">Dominou o México 1986 com a "Mão de Deus" e o Gol do Século.</p>
+                </div>
+            </div>
+            
+            <!-- MESSI -->
+            <div onclick="showLegendModal('messi')" class="legend-card bg-slate-950 border border-slate-700 hover:border-emerald-600 rounded-3xl p-7 cursor-pointer transition-all">
+                <div class="flex items-center gap-x-4">
+                    <div class="w-14 h-14 bg-emerald-600 rounded-2xl flex items-center justify-center flex-shrink-0">
+                        <i class="fas fa-user text-white text-3xl"></i>
+                    </div>
+                    <div>
+                        <div class="text-emerald-400 text-xs font-bold tracking-widest">ARGENTINA</div>
+                        <div class="text-3xl font-bold tracking-tight">Messi</div>
+                    </div>
+                </div>
+                <div class="mt-5">
+                    <span class="inline-block bg-emerald-900 text-emerald-300 text-xs px-3 py-1 rounded-2xl font-semibold">2022</span>
+                    <p class="text-sm text-slate-300 mt-4">Após 5 Copas, finalmente levantou a taça no Catar em 2022.</p>
+                </div>
+            </div>
+            
+            <!-- RONALDO -->
+            <div onclick="showLegendModal('ronaldo')" class="legend-card bg-slate-950 border border-slate-700 hover:border-emerald-600 rounded-3xl p-7 cursor-pointer transition-all">
+                <div class="flex items-center gap-x-4">
+                    <div class="w-14 h-14 bg-emerald-600 rounded-2xl flex items-center justify-center flex-shrink-0">
+                        <i class="fas fa-user text-white text-3xl"></i>
+                    </div>
+                    <div>
+                        <div class="text-emerald-400 text-xs font-bold tracking-widest">BRASIL</div>
+                        <div class="text-3xl font-bold tracking-tight">Ronaldo</div>
+                    </div>
+                </div>
+                <div class="mt-5">
+                    <span class="inline-block bg-emerald-900 text-emerald-300 text-xs px-3 py-1 rounded-2xl font-semibold">2 TÍTULOS</span>
+                    <p class="text-sm text-slate-300 mt-4">O Fenômeno. Herói do pentacampeonato em 2002.</p>
+                </div>
+            </div>
+            
+            <!-- NEYMAR -->
+            <div onclick="showLegendModal('neymar')" class="legend-card bg-slate-950 border border-slate-700 hover:border-emerald-600 rounded-3xl p-7 cursor-pointer transition-all">
+                <div class="flex items-center gap-x-4">
+                    <div class="w-14 h-14 bg-emerald-600 rounded-2xl flex items-center justify-center flex-shrink-0">
+                        <i class="fas fa-user text-white text-3xl"></i>
+                    </div>
+                    <div>
+                        <div class="text-emerald-400 text-xs font-bold tracking-widest">BRASIL</div>
+                        <div class="text-3xl font-bold tracking-tight">Neymar</div>
+                    </div>
+                </div>
+                <div class="mt-5">
+                    <span class="inline-block bg-emerald-900 text-emerald-300 text-xs px-3 py-1 rounded-2xl font-semibold">ERA MODERNA</span>
+                    <p class="text-sm text-slate-300 mt-4">Maior estrela brasileira da geração atual. Magia e liderança.</p>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- BRASIL -->
+    <section id="brasil" class="max-w-screen-2xl mx-auto px-6 pt-16 pb-20">
+        <div class="max-w-4xl mx-auto mb-12">
+            <span class="text-emerald-400 font-semibold tracking-widest text-sm">CAPÍTULO 5</span>
+            <h2 class="heading-font text-6xl tracking-tighter">O Brasil na Copa do Mundo</h2>
+            <p class="mt-3 text-xl text-slate-300">Única seleção presente em todas as edições e maior campeã da história com <span class="font-bold text-emerald-300">5 títulos</span>.</p>
+        </div>
+        
+        <div class="mb-12">
+            <h3 class="font-semibold text-xl mb-6 flex items-center gap-x-3"><i class="fas fa-trophy text-amber-400"></i> As 5 Conquistas Brasileiras</h3>
+            <div class="grid md:grid-cols-5 gap-4">
+                <div class="bg-slate-900 p-5 rounded-2xl border border-emerald-900/50">
+                    <div class="font-mono text-emerald-400 text-sm">1958 • Suécia</div>
+                    <div class="font-bold text-2xl mt-1">5×2 Suécia</div>
+                </div>
+                <div class="bg-slate-900 p-5 rounded-2xl border border-emerald-900/50">
+                    <div class="font-mono text-emerald-400 text-sm">1962 • Chile</div>
+                    <div class="font-bold text-2xl mt-1">3×1 Tchecoslováquia</div>
+                </div>
+                <div class="bg-slate-900 p-5 rounded-2xl border border-emerald-900/50">
+                    <div class="font-mono text-emerald-400 text-sm">1970 • México</div>
+                    <div class="font-bold text-2xl mt-1">4×1 Itália</div>
+                </div>
+                <div class="bg-slate-900 p-5 rounded-2xl border border-emerald-900/50">
+                    <div class="font-mono text-emerald-400 text-sm">1994 • EUA</div>
+                    <div class="font-bold text-2xl mt-1">0×0 (3×2 pên.) Itália</div>
+                </div>
+                <div class="bg-slate-900 p-5 rounded-2xl border border-emerald-900/50">
+                    <div class="font-mono text-emerald-400 text-sm">2002 • Coreia/Japão</div>
+                    <div class="font-bold text-2xl mt-1">2×0 Alemanha</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COPA 2026 -->
+    <section id="2026" class="bg-slate-900 py-16 border-t border-slate-800">
+        <div class="max-w-screen-2xl mx-auto px-6">
+            <div class="max-w-3xl mx-auto text-center mb-10">
+                <span class="inline-block px-4 py-1 bg-emerald-900 text-emerald-300 text-xs font-bold tracking-widest rounded-3xl mb-3">PRÓXIMO CAPÍTULO</span>
+                <h2 class="heading-font text-6xl tracking-tighter">Copa do Mundo 2026</h2>
+                <p class="text-xl mt-2">A maior edição da história</p>
+            </div>
+            
+            <div class="max-w-5xl mx-auto bg-slate-950 border border-emerald-900/30 rounded-3xl p-9 md:p-12">
+                <div class="grid md:grid-cols-2 gap-x-12 gap-y-10">
+                    <div>
+                        <h4 class="font-semibold mb-4 flex items-center gap-x-2"><i class="fas fa-globe text-emerald-400"></i> O que muda em 2026</h4>
+                        <ul class="space-y-3 text-[15px]">
+                            <li><strong>48 seleções</strong> (aumento de 32 para 48)</li>
+                            <li><strong>104 partidas</strong></li>
+                            <li>Primeira vez com <strong>três países-sede</strong>: EUA, México e Canadá</li>
+                            <li>12 grupos de 4 equipes</li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-semibold mb-4">Jogos do Brasil no Grupo C</h4>
+                        <div class="space-y-4 text-sm">
+                            <div class="bg-slate-900 px-5 py-3 rounded-2xl">Brasil × Marrocos — 13 de junho de 2026 • 19h</div>
+                            <div class="bg-slate-900 px-5 py-3 rounded-2xl">Brasil × Haiti — 19 de junho de 2026 • 21h30</div>
+                            <div class="bg-slate-900 px-5 py-3 rounded-2xl">Escócia × Brasil — 24 de junho de 2026 • 19h</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="max-w-screen-2xl mx-auto px-6 py-16">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="heading-font text-5xl tracking-tighter mb-8 text-center">Perguntas Frequentes</h2>
+            
+            <div class="space-y-3">
+                <details class="bg-slate-900 border border-slate-700 rounded-2xl p-1 group">
+                    <summary class="cursor-pointer font-medium px-6 py-4 flex justify-between items-center">Quem teve a ideia de criar a Copa do Mundo?</summary>
+                    <div class="px-6 pb-6 text-sm text-slate-300">A ideia foi liderada por <strong>Jules Rimet</strong>, dirigente francês e ex-presidente da FIFA.</div>
+                </details>
+                
+                <details class="bg-slate-900 border border-slate-700 rounded-2xl p-1 group">
+                    <summary class="cursor-pointer font-medium px-6 py-4 flex justify-between items-center">Quantas vezes o Brasil foi campeão?</summary>
+                    <div class="px-6 pb-6 text-sm text-slate-300">O Brasil é o maior campeão da história com <strong>5 títulos</strong> (1958, 1962, 1970, 1994 e 2002).</div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black py-10 border-t border-slate-800">
+        <div class="max-w-screen-2xl mx-auto px-6 text-center text-xs text-slate-500">
+            <p>Site criado com paixão pelo futebol • Baseado em informações oficiais da FIFA</p>
+        </div>
+    </footer>
+
+    <!-- MODAL LENDAS -->
+    <div id="legend-modal" onclick="if (event.target.id === 'legend-modal') closeModal()" 
+         class="hidden fixed inset-0 bg-black/80 backdrop-blur-sm z-[100] flex items-center justify-center p-4">
+        <div onclick="event.stopImmediatePropagation()" class="bg-slate-900 max-w-lg w-full rounded-3xl overflow-hidden border border-slate-700">
+            <div id="modal-content"></div>
+        </div>
+    </div>
+
+    <script>
+        function showLegendModal(player) {
+            const modal = document.getElementById('legend-modal');
+            const content = document.getElementById('modal-content');
+            let html = '';
+            
+            if (player === 'pele') {
+                html = `
+                    <div class="p-8">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <div class="text-emerald-400 text-xs tracking-[2px] font-bold">BRASIL • O REI</div>
+                                <h3 class="text-5xl font-bold tracking-tighter">Pelé</h3>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-emerald-400 font-mono text-sm">3 TÍTULOS</div>
+                            </div>
+                        </div>
+                        <div class="my-8 text-[15px] leading-relaxed text-slate-300">
+                            Edson Arantes do Nascimento nasceu para fazer história. Aos 17 anos, na Suécia 1958, já era o grande protagonista da primeira conquista brasileira. Em 1970, no México, liderou a melhor seleção de todos os tempos e conquistou o tricampeonato — feito único até hoje.
+                        </div>
+                    </div>`;
+            } else if (player === 'maradona') {
+                html = `
+                    <div class="p-8">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <div class="text-emerald-400 text-xs tracking-[2px] font-bold">ARGENTINA</div>
+                                <h3 class="text-5xl font-bold tracking-tighter">Diego Maradona</h3>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-amber-400 font-mono text-sm">1 TÍTULO</div>
+                            </div>
+                        </div>
+                        <div class="my-8 text-[15px] leading-relaxed text-slate-300">
+                            Ninguém dominou um único torneio como Maradona em 1986. Ele foi o time inteiro. Fez o polêmico gol da "Mão de Deus" e, cinco minutos depois, o antológico "Gol do Século" contra a Inglaterra.
+                        </div>
+                    </div>`;
+            } else if (player === 'messi') {
+                html = `
+                    <div class="p-8">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <div class="text-emerald-400 text-xs tracking-[2px] font-bold">ARGENTINA</div>
+                                <h3 class="text-5xl font-bold tracking-tighter">Lionel Messi</h3>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-emerald-400 font-mono text-sm">1 TÍTULO</div>
+                            </div>
+                        </div>
+                        <div class="my-8 text-[15px] leading-relaxed text-slate-300">
+                            Após quatro Copas frustradas, Messi finalmente realizou o sonho em 2022. Com atuações magistrais, conduziu a Argentina ao título contra a França na final mais emocionante da história recente.
+                        </div>
+                    </div>`;
+            } else if (player === 'ronaldo') {
+                html = `
+                    <div class="p-8">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <div class="text-emerald-400 text-xs tracking-[2px] font-bold">BRASIL • O FENÔMENO</div>
+                                <h3 class="text-5xl font-bold tracking-tighter">Ronaldo Nazário</h3>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-emerald-400 font-mono text-sm">2 TÍTULOS</div>
+                            </div>
+                        </div>
+                        <div class="my-8 text-[15px] leading-relaxed text-slate-300">
+                            Depois de lesões graves e a decepção de 1998, Ronaldo voltou em 2002 mais forte que nunca. Marcou dois gols na final contra a Alemanha e se tornou o grande herói do pentacampeonato brasileiro.
+                        </div>
+                    </div>`;
+            } else if (player === 'neymar') {
+                html = `
+                    <div class="p-8">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <div class="text-emerald-400 text-xs tracking-[2px] font-bold">BRASIL</div>
+                                <h3 class="text-5xl font-bold tracking-tighter">Neymar Jr.</h3>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-emerald-400 font-mono text-sm">ERA MODERNA</div>
+                            </div>
+                        </div>
+                        <div class="my-8 text-[15px] leading-relaxed text-slate-300">
+                            A maior estrela brasileira da geração atual. Conhecido pela habilidade extraordinária, dribles impossíveis e capacidade de decidir jogos. Em 2014 foi o grande nome da campanha até a semifinal.
+                        </div>
+                    </div>`;
+            }
+            
+            content.innerHTML = html;
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+        
+        function closeModal() {
+            const modal = document.getElementById('legend-modal');
+            modal.classList.remove('flex');
+            modal.classList.add('hidden');
+        }
+        
+        // Mobile menu
+        const mobileBtn = document.createElement('button');
+        // (Opcional: se quiser adicionar menu mobile depois)
+        
+        console.log('%c[Site] Código completo carregado com sucesso!', 'color:#10b981');
+    </script>
+</body>
+</html>
